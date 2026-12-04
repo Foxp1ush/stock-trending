@@ -1,0 +1,382 @@
+{
+  "date": "2026-12-04",
+  "fetched_at": "2026-12-04T10:44:17Z",
+  "combined_top10": [
+    {
+      "ticker": "NVDA",
+      "count": 1551,
+      "sources_count": 7
+    },
+    {
+      "ticker": "SPY",
+      "count": 557,
+      "sources_count": 5
+    },
+    {
+      "ticker": "QQQ",
+      "count": 369,
+      "sources_count": 5
+    },
+    {
+      "ticker": "MSTR",
+      "count": 299,
+      "sources_count": 2
+    },
+    {
+      "ticker": "SNDK",
+      "count": 217,
+      "sources_count": 4
+    },
+    {
+      "ticker": "MU",
+      "count": 203,
+      "sources_count": 7
+    },
+    {
+      "ticker": "AMD",
+      "count": 186,
+      "sources_count": 7
+    },
+    {
+      "ticker": "LAES",
+      "count": 131,
+      "sources_count": 3
+    },
+    {
+      "ticker": "TSLA",
+      "count": 121,
+      "sources_count": 7
+    },
+    {
+      "ticker": "NBIS",
+      "count": 86,
+      "sources_count": 3
+    }
+  ],
+  "by_source": {
+    "apewisdom:all-stocks": [
+      {
+        "ticker": "NVDA",
+        "count": 776
+      },
+      {
+        "ticker": "SPY",
+        "count": 279
+      },
+      {
+        "ticker": "QQQ",
+        "count": 185
+      },
+      {
+        "ticker": "MSTR",
+        "count": 150
+      },
+      {
+        "ticker": "SNDK",
+        "count": 109
+      },
+      {
+        "ticker": "MU",
+        "count": 101
+      },
+      {
+        "ticker": "AMD",
+        "count": 92
+      },
+      {
+        "ticker": "LAES",
+        "count": 66
+      },
+      {
+        "ticker": "TSLA",
+        "count": 59
+      },
+      {
+        "ticker": "GOOGL",
+        "count": 43
+      }
+    ],
+    "apewisdom:wallstreetbets": [
+      {
+        "ticker": "NVDA",
+        "count": 749
+      },
+      {
+        "ticker": "SPY",
+        "count": 272
+      },
+      {
+        "ticker": "QQQ",
+        "count": 165
+      },
+      {
+        "ticker": "MSTR",
+        "count": 149
+      },
+      {
+        "ticker": "SNDK",
+        "count": 101
+      },
+      {
+        "ticker": "MU",
+        "count": 96
+      },
+      {
+        "ticker": "AMD",
+        "count": 85
+      },
+      {
+        "ticker": "TSLA",
+        "count": 57
+      },
+      {
+        "ticker": "LAES",
+        "count": 48
+      },
+      {
+        "ticker": "NBIS",
+        "count": 42
+      }
+    ],
+    "apewisdom:stocks": [
+      {
+        "ticker": "NVDA",
+        "count": 21
+      },
+      {
+        "ticker": "QQQ",
+        "count": 7
+      },
+      {
+        "ticker": "SNDK",
+        "count": 6
+      },
+      {
+        "ticker": "AMD",
+        "count": 5
+      },
+      {
+        "ticker": "ARR",
+        "count": 5
+      },
+      {
+        "ticker": "BBW",
+        "count": 4
+      },
+      {
+        "ticker": "CRWD",
+        "count": 4
+      },
+      {
+        "ticker": "AGX",
+        "count": 3
+      },
+      {
+        "ticker": "ET",
+        "count": 3
+      },
+      {
+        "ticker": "GOOGL",
+        "count": 3
+      }
+    ],
+    "apewisdom:investing": [
+      {
+        "ticker": "QQQ",
+        "count": 11
+      },
+      {
+        "ticker": "FCF",
+        "count": 6
+      },
+      {
+        "ticker": "SPY",
+        "count": 3
+      },
+      {
+        "ticker": "UI",
+        "count": 3
+      },
+      {
+        "ticker": "VOO",
+        "count": 3
+      },
+      {
+        "ticker": "IBKR",
+        "count": 2
+      },
+      {
+        "ticker": "NVDA",
+        "count": 2
+      },
+      {
+        "ticker": "AAPL",
+        "count": 1
+      },
+      {
+        "ticker": "ADBE",
+        "count": 1
+      },
+      {
+        "ticker": "ALL",
+        "count": 1
+      }
+    ],
+    "apewisdom:Daytrading": [
+      {
+        "ticker": "AAPL",
+        "count": 1
+      },
+      {
+        "ticker": "ADP",
+        "count": 1
+      },
+      {
+        "ticker": "ALL",
+        "count": 1
+      },
+      {
+        "ticker": "AMD",
+        "count": 1
+      },
+      {
+        "ticker": "AMP",
+        "count": 1
+      },
+      {
+        "ticker": "AMT",
+        "count": 1
+      },
+      {
+        "ticker": "AMZN",
+        "count": 1
+      },
+      {
+        "ticker": "AVGO",
+        "count": 1
+      },
+      {
+        "ticker": "BC",
+        "count": 1
+      },
+      {
+        "ticker": "BP",
+        "count": 1
+      }
+    ],
+    "apewisdom:Shortsqueeze": [
+      {
+        "ticker": "AAPL",
+        "count": 1
+      },
+      {
+        "ticker": "AKAN",
+        "count": 1
+      },
+      {
+        "ticker": "ALL",
+        "count": 1
+      },
+      {
+        "ticker": "AM",
+        "count": 1
+      },
+      {
+        "ticker": "AMC",
+        "count": 1
+      },
+      {
+        "ticker": "AMD",
+        "count": 1
+      },
+      {
+        "ticker": "API",
+        "count": 1
+      },
+      {
+        "ticker": "ASTS",
+        "count": 1
+      },
+      {
+        "ticker": "BULL",
+        "count": 1
+      },
+      {
+        "ticker": "CC",
+        "count": 1
+      }
+    ],
+    "apewisdom:pennystocks": [
+      {
+        "ticker": "LAES",
+        "count": 17
+      },
+      {
+        "ticker": "LOOP",
+        "count": 11
+      },
+      {
+        "ticker": "RS",
+        "count": 3
+      },
+      {
+        "ticker": "SRFM",
+        "count": 3
+      },
+      {
+        "ticker": "CCTG",
+        "count": 2
+      },
+      {
+        "ticker": "GOGO",
+        "count": 2
+      },
+      {
+        "ticker": "AAPL",
+        "count": 1
+      },
+      {
+        "ticker": "ALL",
+        "count": 1
+      },
+      {
+        "ticker": "AMD",
+        "count": 1
+      },
+      {
+        "ticker": "AMZN",
+        "count": 1
+      }
+    ]
+  },
+  "source_stats": {
+    "apewisdom:all-stocks": {
+      "raw_items": 50,
+      "valid_items": 49
+    },
+    "apewisdom:wallstreetbets": {
+      "raw_items": 50,
+      "valid_items": 49
+    },
+    "apewisdom:stocks": {
+      "raw_items": 50,
+      "valid_items": 50
+    },
+    "apewisdom:investing": {
+      "raw_items": 50,
+      "valid_items": 49
+    },
+    "apewisdom:Daytrading": {
+      "raw_items": 50,
+      "valid_items": 49
+    },
+    "apewisdom:Shortsqueeze": {
+      "raw_items": 47,
+      "valid_items": 46
+    },
+    "apewisdom:pennystocks": {
+      "raw_items": 50,
+      "valid_items": 49
+    }
+  }
+}
