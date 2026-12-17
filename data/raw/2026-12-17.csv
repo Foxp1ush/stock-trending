@@ -1,0 +1,347 @@
+date,fetched_at,source,rank,ticker,name,mentions,upvotes,rank_24h_ago,mentions_24h_ago
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,1,NVDA,NVIDIA,852,2239,1,1024
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,2,SPY,SPDR S&amp;P 500 ETF Trust,374,767,2,569
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,3,MU,Micron Technology,288,808,5,139
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,4,QQQ,Invesco QQQ ETF,161,261,4,219
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,5,AMD,AMD,101,359,6,76
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,6,MSTR,MicroStrategy,71,114,11,42
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,7,GOOG,Alphabet (Google),63,176,10,73
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,8,DTE,DTE Energy,57,183,7,65
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,9,GOOGL,Alphabet (Google),53,161,12,60
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,10,ET,Energy Transfer Partners,40,54,15,41
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,11,SPCX,SpaceX,39,112,8,68
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,12,VOO,Vanguard S&amp;P 500 ETF,37,78,16,44
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,13,SOXL,Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share,34,69,20,32
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,14,AM,Antero Midstream,33,65,18,30
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,15,IT,Gartner,31,88,17,38
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,16,ORCL,Oracle,27,47,3,155
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,17,SNDK,Sandisk,26,55,19,38
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,18,MSFT,Microsoft,26,41,13,52
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,19,RKLB,Rocket Lab USA,25,60,32,17
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,20,TSLA,Tesla,24,138,9,70
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,21,YOU,CLEAR Secure,22,31,37,16
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,22,NBIS,Nebius Group,19,31,25,22
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,23,ES,Eversource Energy,19,42,34,20
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,24,INTC,Intel,19,40,30,18
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,25,JPM,JPMorgan Chase,18,1935,49,14
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,26,SO,Southern Company,17,38,77,7
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,27,AVGO,Broadcom,16,23,27,21
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,28,AMZN,Amazon,16,35,21,27
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,29,NYT,New York Times,15,85,366,12
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,30,MRVL,Marvell Technology Group,15,99,63,9
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,31,CRWV,CoreWeave,14,13,23,25
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,32,GLP,Global Partners LP,14,33,126,4
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,33,META,Meta Platforms (Facebook),14,31,47,16
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,34,API,Agora.io,13,48,53,12
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,35,ASTS,AST SpaceMobile,13,15,29,20
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,36,SGOV,iShares Trust - iShares 0-3 Month Treasury Bond ETF,13,33,28,18
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,37,AAPL,Apple,12,17,26,20
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,38,PUMP,ProPetro,11,25,601,1
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,39,VTI,Vanguard Total Stock Market ETF,11,42,57,11
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,40,ON,ON Semiconductor,11,44,91,5
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,41,ALL,Allstate,11,67,43,11
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,42,DC,Dakota Gold,10,21,111,4
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,43,LIDR,AEye,10,17,0,
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,44,AGI,Alamos Gold,10,24,22,22
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,45,JBL,Jabil,10,20,0,
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,46,TSM,TSMC,10,22,60,11
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,47,RR,Richtech Robotics,9,18,744,1
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,48,OLB,OLB Group,9,22,0,
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,49,AG,First Majestic Silver,9,430,437,1
+2026-12-17,2026-12-17T01:51:59Z,apewisdom:all-stocks,50,PANW,Palo Alto Networks,9,11,148,3
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,1,NVDA,NVIDIA,809,1889,1,986
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,2,SPY,SPDR S&amp;P 500 ETF Trust,345,731,2,529
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,3,MU,Micron Technology,274,751,5,129
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,4,QQQ,Invesco QQQ ETF,148,249,4,207
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,5,AMD,AMD,89,332,6,69
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,6,MSTR,MicroStrategy,71,114,9,42
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,7,GOOG,Alphabet (Google),59,162,12,62
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,8,GOOGL,Alphabet (Google),48,139,11,54
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,9,DTE,DTE Energy,45,142,10,51
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,10,ET,Energy Transfer Partners,37,50,15,39
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,11,SPCX,SpaceX,33,99,7,64
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,12,SOXL,Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share,32,67,21,25
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,13,AM,Antero Midstream,29,60,20,23
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,14,ORCL,Oracle,25,41,3,149
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,15,RKLB,Rocket Lab USA,24,55,25,16
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,16,IT,Gartner,24,76,16,33
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,17,SNDK,Sandisk,23,38,17,38
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,18,MSFT,Microsoft,22,33,13,46
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,19,VOO,Vanguard S&amp;P 500 ETF,21,32,18,30
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,20,TSLA,Tesla,21,129,8,66
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,21,YOU,CLEAR Secure,18,23,50,9
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,22,JPM,JPMorgan Chase,18,1935,52,10
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,23,INTC,Intel,18,39,24,17
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,24,NBIS,Nebius Group,17,34,22,20
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,25,MRVL,Marvell Technology Group,14,95,67,6
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,26,AVGO,Broadcom,14,18,28,17
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,27,GLP,Global Partners LP,13,29,97,4
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,28,ASTS,AST SpaceMobile,13,15,29,17
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,29,SO,Southern Company,13,32,65,5
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,30,CRWV,CoreWeave,12,16,26,19
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,31,NYT,New York Times,12,60,288,11
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,32,AMZN,Amazon,12,27,19,25
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,33,META,Meta Platforms (Facebook),11,25,42,14
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,34,PUMP,ProPetro,11,25,457,1
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,35,ON,ON Semiconductor,10,28,86,3
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,36,AAPL,Apple,10,15,27,14
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,37,API,Agora.io,9,42,56,9
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,38,PANW,Palo Alto Networks,9,11,112,3
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,39,ALL,Allstate,9,25,51,7
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,40,DC,Dakota Gold,8,16,126,2
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,41,GME,GameStop,8,10,36,13
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,42,PLTR,Palantir,8,11,79,6
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,43,BYND,Beyond Meat,8,9,14,46
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,44,STX,Seagate Technology,8,9,229,1
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,45,NOW,ServiceNow,8,157,34,12
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,46,CBRS,Cerebras Systems,7,12,131,1
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,47,BULL,Webull,7,13,591,2
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,48,RDDT,Reddit,7,9,30,16
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,49,SMH,VanEck Vectors ETF Trust - VanEck Vectors Semiconductor ETF,7,10,380,1
+2026-12-17,2026-12-17T01:52:00Z,apewisdom:wallstreetbets,50,HR,Healthcare Realty,7,73,54,4
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,1,NVDA,NVIDIA,31,237,1,19
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,2,MU,Micron Technology,7,46,9,4
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,3,AMD,AMD,6,19,19,3
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,4,SPY,SPDR S&amp;P 500 ETF Trust,5,9,3,10
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,5,GOOGL,Alphabet (Google),4,22,16,3
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,6,AGI,Alamos Gold,4,14,2,12
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,7,IT,Gartner,4,9,91,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,8,ARM,Arm Holdings,3,54,0,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,9,FTC,First Trust Exchange-Traded Fund III - First Trust Large Capital Growt,3,567,0,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,10,SPCX,SpaceX,3,10,13,3
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,11,JBL,Jabil,3,9,0,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,12,GOOG,Alphabet (Google),3,14,33,3
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,13,QQQ,Invesco QQQ ETF,2,3,14,5
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,14,VTI,Vanguard Total Stock Market ETF,2,15,10,5
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,15,SSO,ProShares Trust - ProShares Ultra S&P500,2,2,186,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,16,QLD,ProShares Trust - ProShares Ultra QQQ,2,3,0,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,17,NYT,New York Times,2,25,0,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,18,LULU,lululemon athletica,2,8,103,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,19,IP,International Paper,2,6,70,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,20,TSM,TSMC,2,8,40,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,21,TSLA,Tesla,2,9,39,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,22,CARE,Carter Bankshares,1,1,0,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,23,MH,McGraw Hill,1,40,282,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,24,TP,Ticketplus,1,3,281,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,25,IA,Innovative Aerosystems,1,0,280,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,26,SMA,SmartStop Self Storage REIT,1,-6,279,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,27,SNDK,Sandisk,1,2,278,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,28,ASIC,Ategrity Specialty Insurance Company,1,14,277,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,29,CRWV,CoreWeave,1,-2,275,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,30,XYZ,Block,1,1,274,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,31,NBIS,Nebius Group,1,-2,273,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,32,GRAL,GRAIL,1,1,273,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,33,WAY,Waystar,1,5,270,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,34,CXT,Crane NXT,1,1,269,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,35,MLP,Maui Land &amp; Pineapple Company,1,1,268,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,36,OKLO,Oklo,1,4,267,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,37,DJT,Trump Media &amp; Technology Group,1,3,266,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,38,LOT,Lotus Technology,1,11,30,2
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,39,RDDT,Reddit,1,2,265,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,40,MSS,Maison Solutions,1,2,264,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,41,LUNR,Intuitive Machines,1,17,263,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,42,LINK,Interlink Electronics,1,1,29,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,43,PCB,PCB Bancorp,1,1,262,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,44,ONDS,Ondas Holdings,1,3,17,2
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,45,UTI,Universal Technical Institute,1,3,260,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,46,DRS,Leonardo DRS,1,2,259,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,47,NANC,Unusual Whales Subversive Democratic Trading ETF,1,0,263,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,48,EU,enCore Energy,1,2,258,1
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,49,BY,Byline Bancorp,1,3,257,
+2026-12-17,2026-12-17T01:52:01Z,apewisdom:stocks,50,DC,Dakota Gold,1,1,255,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,1,SPY,SPDR S&amp;P 500 ETF Trust,12,15,13,5
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,2,QQQ,Invesco QQQ ETF,7,6,142,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,3,SGOV,iShares Trust - iShares 0-3 Month Treasury Bond ETF,6,18,14,2
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,4,NVDA,NVIDIA,5,6,1,10
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,5,SPMO,Invesco Capital Management LLC - Invesco S&P 500 Momentum ETF,4,9,0,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,6,SMA,SmartStop Self Storage REIT,3,5,203,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,7,CD,Chindata,3,3,15,2
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,8,VTI,Vanguard Total Stock Market ETF,3,10,127,2
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,9,VOO,Vanguard S&amp;P 500 ETF,3,16,2,8
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,10,RSP,Invesco Capital Management LLC - Invesco S&P 500 Equal Weight ETF,2,2,140,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,11,VT,"Vanguard Group, Inc. - Vanguard Total World Stock ETF",2,7,12,6
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,12,RBA,Ritchie Bros. Auctioneers,2,1,80,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,13,TP,Ticketplus,1,1,205,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,14,IA,Innovative Aerosystems,1,2,204,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,15,SNDK,Sandisk,1,0,202,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,16,BETA,BETA Technologies,1,1,201,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,17,ASIC,Ategrity Specialty Insurance Company,1,1,200,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,18,CRWV,CoreWeave,1,1,199,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,19,XYZ,Block,1,1,205,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,20,NBIS,Nebius Group,1,1,198,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,21,TEM,Tempus AI,1,12,196,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,22,WAY,Waystar,1,11,195,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,23,DJT,Trump Media &amp; Technology Group,1,1,194,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,24,LOT,Lotus Technology,1,1,193,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,25,RDDT,Reddit,1,-14,192,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,26,RR,Richtech Robotics,1,2,191,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,27,LUNR,Intuitive Machines,1,1,190,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,28,LINK,Interlink Electronics,1,-5,189,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,29,ONDS,Ondas Holdings,1,1,188,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,30,SMID,Smith-Midland,1,1,187,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,31,EU,enCore Energy,1,5,185,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,32,DC,Dakota Gold,1,6,184,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,33,PR,Permian Resources,1,2,183,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,34,BBAI,BigBear.ai,1,12,182,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,35,BH,Biglari,1,19,181,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,36,API,Agora.io,1,1,180,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,37,GOOGL,Alphabet (Google),1,1,179,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,38,GLP,Global Partners LP,1,4,189,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,39,META,Meta Platforms (Facebook),1,1,178,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,40,APLD,Applied Blockchain,1,1,177,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,41,RCAT,Red Cat Holdings,1,1,176,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,42,PL,Planet Labs,1,3,175,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,43,GIC,Global Industrial Company,1,1,174,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,44,ARR,ARMOUR Residential REIT,1,1,16,2
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,45,FA,First Advantage,1,1,173,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,46,TIL,Instil Bio,1,2,172,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,47,IREN,Iris Energy,1,1,170,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,48,OG,Onion Global,1,0,169,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,49,IONQ,IonQ,1,2,173,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:investing,50,RKLB,Rocket Lab USA,1,1,168,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,1,ES,Eversource Energy,11,39,2,12
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,2,RR,Richtech Robotics,9,18,140,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,3,ATR,AptarGroup,8,10,81,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,4,TP,Ticketplus,6,13,13,2
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,5,SPY,SPDR S&amp;P 500 ETF Trust,6,14,1,11
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,6,DTE,DTE Energy,6,13,10,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,7,API,Agora.io,3,6,131,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,8,YOU,CLEAR Secure,2,7,9,3
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,9,AM,Antero Midstream,2,3,5,2
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,10,MA,Mastercard,2,3,18,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,11,IA,Innovative Aerosystems,1,5,154,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,12,SMA,SmartStop Self Storage REIT,1,1,153,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,13,SNDK,Sandisk,1,3,152,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,14,PPCB,Propanc Biopharma,1,0,151,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,15,SMC,Summit Midstream,1,2,149,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,16,CRWV,CoreWeave,1,1,148,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,17,PN,Skycorp Solar Group,1,1,0,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,18,XYZ,Block,1,0,150,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,19,NBIS,Nebius Group,1,2,147,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,20,WAY,Waystar,1,1,145,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,21,MMA,Alta Global Group,1,5,146,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,22,DJT,Trump Media &amp; Technology Group,1,-2,143,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,23,LOT,Lotus Technology,1,1,142,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,24,RDDT,Reddit,1,1,141,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,25,MSS,Maison Solutions,1,1,139,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,26,ARM,Arm Holdings,1,1,138,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,27,JOB,GEE Group,1,1,137,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,28,LINK,Interlink Electronics,1,0,136,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,29,EU,enCore Energy,1,1,134,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,30,DC,Dakota Gold,1,0,133,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,31,PR,Permian Resources,1,1,132,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,32,GOOGL,Alphabet (Google),1,1,130,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,33,META,Meta Platforms (Facebook),1,1,129,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,34,RGTI,Rigetti Computing,1,2,0,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,35,PL,Planet Labs,1,1,128,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,36,FA,First Advantage,1,1,127,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,37,CD,Chindata,1,4,126,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,38,IREN,Iris Energy,1,1,125,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,39,RKLB,Rocket Lab USA,1,1,124,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,40,ANY,Sphere 3D,1,5,123,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,41,UP,Wheels Up,1,0,122,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,42,FOR,Forestar Group,1,2,121,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,43,CAN,Canaan,1,701,122,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,44,ASTS,AST SpaceMobile,1,1,120,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,45,HOOD,Robinhood,1,1,119,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,46,CIA,Citizens Inc,1,1,118,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,47,OPEN,Opendoor,1,1,116,
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,48,CSV,Carriage Services,1,2,7,4
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,49,FI,Frank's International,1,1,115,1
+2026-12-17,2026-12-17T01:52:02Z,apewisdom:Daytrading,50,AHH,Armada Hoffler Properties,1,2,114,1
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,1,IBKR,Interactive Brokers,3,1,1,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,2,SNDK,Sandisk,1,84,25,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,3,NBIS,Nebius Group,1,2,24,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,4,DJT,Trump Media &amp; Technology Group,1,1,23,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,5,LOT,Lotus Technology,1,1,22,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,6,RDDT,Reddit,1,2,21,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,7,LINK,Interlink Electronics,1,1,20,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,8,EU,enCore Energy,1,2,19,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,9,PR,Permian Resources,1,1,18,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,10,API,Agora.io,1,50,17,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,11,META,Meta Platforms (Facebook),1,2,15,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,12,IREN,Iris Energy,1,1,14,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,13,RKLB,Rocket Lab USA,1,1,2,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,14,ATER,Aterian,1,1,12,1
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,15,UP,Wheels Up,1,2,11,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,16,ASTS,AST SpaceMobile,1,-4,10,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,17,YOU,CLEAR Secure,1,1,9,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,18,OPEN,Opendoor,1,1,8,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,19,AMC,AMC Entertainment,1,4,7,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,20,GME,GameStop,1,4,6,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,21,SLS,Sellas Life Sciences,1,59,5,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,22,SPY,SPDR S&amp;P 500 ETF Trust,1,3,4,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,23,QQQ,Invesco QQQ ETF,1,59,3,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,24,VTI,Vanguard Total Stock Market ETF,1,8,13,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,25,VOO,Vanguard S&amp;P 500 ETF,1,6,46,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,26,SOXL,Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share,1,3,45,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,27,SPCX,SpaceX,1,2,44,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,28,AM,Antero Midstream,1,2,43,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,29,ET,Energy Transfer Partners,1,6,42,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,30,BYND,Beyond Meat,1,1,41,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,31,IQ,iQIYI,1,-1,40,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,32,PS,Pluralsight,1,19,26,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,33,SMCI,Supermicro,1,3,39,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,34,IT,Gartner,1,2,38,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,35,NOW,ServiceNow,1,0,37,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,36,MU,Micron Technology,1,2,36,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,37,IP,International Paper,1,4,35,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,38,GL,Globe Life,1,2,34,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,39,DTE,DTE Energy,1,2,33,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,40,ALL,Allstate,1,61,32,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,41,AMD,AMD,1,16,31,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,42,NVDA,NVIDIA,1,1,30,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,43,TSLA,Tesla,1,7,29,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,44,GOOG,Alphabet (Google),1,7,28,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,45,AAPL,Apple,1,1,27,
+2026-12-17,2026-12-17T01:52:03Z,apewisdom:Shortsqueeze,46,MSFT,Microsoft,1,1,47,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,1,OLB,OLB Group,9,22,0,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,2,LIDR,AEye,7,14,0,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,3,CABA,Cabaletta Bio,6,17,1,9
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,4,LAES,SEALSQ,3,6,4,2
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,5,SSTK,Shutterstock,3,8,2,4
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,6,DVLT,Datavault AI,1,2,121,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,7,KDK,Kodiak AI,1,3,120,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,8,KYNB,Kyntra Bio,1,2,119,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,9,SNDK,Sandisk,1,3,118,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,10,POAS,Phaos Technology Holdings,1,4,117,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,11,PPCB,Propanc Biopharma,1,1,116,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,12,SCNX,Scienture Holdings,1,3,115,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,13,GXAI,Gaxos.ai,1,1,114,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,14,FFAI,Faraday Future,1,1,113,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,15,CRWV,CoreWeave,1,4,112,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,16,CSAI,Cloudastructure,1,-3,0,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,17,ADUR,Aduro Clean Technologies,1,1,111,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,18,NBIS,Nebius Group,1,1,110,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,19,STI,Solidion Technology,1,1,109,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,20,SDA,SunCar Technology Group,1,1,0,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,21,ICU,SeaStar Medical,1,1,108,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,22,IVA,Inventiva,1,3,107,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,23,LOT,Lotus Technology,1,1,106,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,24,NVNO,enVVeno Medical Corporation,1,2,105,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,25,RDDT,Reddit,1,2,104,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,26,AS,Amer Sports,1,1,108,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,27,FBLG,FibroBiologics,1,3,0,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,28,RR,Richtech Robotics,1,5,103,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,29,HG,Hamilton Insurance Group,1,6,0,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,30,ATPC,Agape ATP,1,1,102,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,31,MSS,Maison Solutions,1,1,101,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,32,LINK,Interlink Electronics,1,1,100,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,33,GNSS,Genasys,1,0,0,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,34,ONDS,Ondas Holdings,1,5,99,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,35,CWD,CaliberCos,1,1,97,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,36,EU,enCore Energy,1,0,98,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,37,DC,Dakota Gold,1,4,96,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,38,PR,Permian Resources,1,1,95,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,39,API,Agora.io,1,1,94,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,40,ENSC,Ensysce Biosciences,1,2,91,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,41,META,Meta Platforms (Facebook),1,4,90,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,42,TROO,Troops,1,3,89,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,43,RCAT,Red Cat Holdings,1,3,87,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,44,PL,Planet Labs,1,6,86,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,45,MX,Magnachip,1,6,85,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,46,BLGO,BioLargo,1,-1,84,1
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,47,SKIL,Skillsoft,1,0,0,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,48,IREN,Iris Energy,1,3,3,2
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,49,ACHR,Archer Aviation,1,3,83,
+2026-12-17,2026-12-17T01:52:04Z,apewisdom:pennystocks,50,RKLB,Rocket Lab USA,1,-5,82,
